@@ -13,8 +13,6 @@ export default function Home() {
 
   return (
     <>
-      <KoiPond />
-
       <main className="relative z-10">
         <section className="flex min-h-svh flex-col items-center justify-center px-6 text-center">
           <h1 className="font-serif text-5xl text-white drop-shadow-[0_2px_18px_rgba(0,20,30,0.8)] sm:text-7xl">
